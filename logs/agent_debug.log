@@ -1,0 +1,21 @@
+2026-05-02T10:55:16 [INFO] main — HackerRank Orchestrate Triage Agent starting…
+2026-05-02T10:55:16 [INFO] main —   Input : C:\Users\ASUS\Desktop\HKT and CS\Hacker Rank Orchestrate\hackerrank-orchestrate-may26-main\support_tickets\support_tickets.csv
+2026-05-02T10:55:16 [INFO] main —   Output: C:\Users\ASUS\Desktop\HKT and CS\Hacker Rank Orchestrate\hackerrank-orchestrate-may26-main\support_tickets\output.csv
+2026-05-02T10:55:16 [INFO] main —   Data  : C:\Users\ASUS\Desktop\HKT and CS\Hacker Rank Orchestrate\hackerrank-orchestrate-may26-main\data
+2026-05-02T10:55:16 [INFO] main —   Model : llama-3.3-70b-versatile (Groq)
+2026-05-02T10:55:21 [INFO] retriever — Building corpus index (this may take a minute)…
+2026-05-02T10:55:21 [INFO] retriever — Loaded 774 documents from corpus
+2026-05-02T10:55:21 [INFO] retriever — Built 4947 chunks from 774 documents
+2026-05-02T10:55:21 [INFO] retriever — Embedding 4947 chunks with all-MiniLM-L6-v2…
+2026-05-02T10:58:39 [INFO] retriever — Corpus index built and cached at C:\Users\ASUS\Desktop\HKT and CS\Hacker Rank Orchestrate\hackerrank-orchestrate-may26-main\Submission\.cache
+2026-05-02T10:58:39 [DEBUG] retriever — BM25 index built over 4947 chunks
+2026-05-02T10:58:40 [INFO] main — Single-ticket mode: 'Claude is not loading'
+2026-05-02T10:58:40 [INFO] agent — [0] Processing ticket: subject='App broken' company='Claude'
+2026-05-02T10:58:40 [DEBUG] agent — [0] Expanded queries: ['Claude app fails to launch', "Claude application won't load"]
+2026-05-02T10:58:40 [DEBUG] retriever — retrieve(): query='App broken Claude is not loading' domain=claude → 5 results (top score=0.642)
+2026-05-02T10:58:40 [DEBUG] agent — [0] Retrieved 5 chunks; top score=0.642
+2026-05-02T10:58:40 [DEBUG] classifier — classify: domain=claude req_type=bug conf=0.60 product_area=claude-mobile-apps
+2026-05-02T10:58:40 [DEBUG] agent — [0] Sending to LLM (model=llama-3.3-70b-versatile)…
+2026-05-02T10:58:41 [DEBUG] agent — [0] LLM raw response: {
+  "response": "The issue with Claude not loading could be due to an unsupported region, device, or iOS version. Please check the system requirements and ensure you are running the latest version of iOS, as Claude supports iOS version 17.0 and above [Installing Claude for iOS]. If the issue persist
+2026-05-02T10:58:41 [INFO] agent — [0] REPLIED — product_area=Claude Mobile App req_type=product_issue confidence=0.80

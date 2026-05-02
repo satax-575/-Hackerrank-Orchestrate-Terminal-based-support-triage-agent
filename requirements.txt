@@ -1,0 +1,14 @@
+# HackerRank Orchestrate — Python dependencies
+# Install with: pip install -r requirements.txt
+
+groq>=0.5,<1.0
+sentence-transformers>=3.0,<4.0
+faiss-cpu>=1.8,<2.0
+rank-bm25>=0.2,<1.0
+pydantic>=2.5,<3.0
+pandas>=2.2,<3.0
+tqdm>=4.66,<5.0
+langdetect>=1.0,<2.0
+python-dotenv>=1.0,<2.0
+numpy>=1.26,<2.0
+torchvision
